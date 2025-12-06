@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+shap
+matplotlib
+seaborn
+joblib
+streamlit
+pytorch
+torch
+pytorch-tabnet
+plotly
+scikit-optimize
+imbalanced-learn
